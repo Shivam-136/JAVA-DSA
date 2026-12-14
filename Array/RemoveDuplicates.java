@@ -13,7 +13,6 @@ public class RemoveDuplicates {
                     break;
                 }
             }
-
             if (!duplicate) {
                 System.out.print(arr[i] + " ");
             }
